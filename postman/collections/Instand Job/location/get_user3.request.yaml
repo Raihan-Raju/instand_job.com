@@ -1,0 +1,6 @@
+$kind: http-request
+url: ""
+method: GET
+settings: {}
+examples: .resources/get_user3.resources/examples
+order: 2000

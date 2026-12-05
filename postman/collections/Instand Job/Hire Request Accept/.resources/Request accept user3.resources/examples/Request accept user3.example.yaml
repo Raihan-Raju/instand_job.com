@@ -1,0 +1,46 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/v1/job-assignments/1/accept
+  method: POST
+  body:
+    type: json
+    content: ""
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.18
+    Cache-Control: no-cache, private
+    Date: Sat, 05 Dec 2026 08:18:14 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Job assignment accepted successfully.",
+        "data": {
+          "assignment": {
+            "id": 1,
+            "marketplace_job_id": 2,
+            "worker_id": 3,
+            "status": "accepted",
+            "request_type": "direct",
+            "requested_at": "2026-12-05T08:16:28.000000Z",
+            "responded_at": "2026-12-05T08:18:14.000000Z",
+            "expires_at": "2026-12-05T08:18:28.000000Z",
+            "accepted_at": "2026-12-05T08:18:14.000000Z",
+            "rejected_at": null,
+            "started_at": null,
+            "completed_at": null,
+            "rejection_reason": null,
+            "cancellation_reason": null,
+            "created_at": "2026-12-05T06:47:32.000000Z",
+            "updated_at": "2026-12-05T08:18:14.000000Z"
+          }
+        }
+      }
+order: 1000

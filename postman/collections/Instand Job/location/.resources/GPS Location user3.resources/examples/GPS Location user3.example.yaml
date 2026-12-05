@@ -1,0 +1,40 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/v1/location
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \  \"latitude\": 23.8103,\r
+
+      \  \"longitude\": 90.4125,\r
+
+      \  \"accuracy\": 10\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.18
+    Cache-Control: no-cache, private
+    Date: Sat, 05 Dec 2026 05:40:43 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "success": true,
+        "message": "Current location updated successfully.",
+        "data": {
+          "latitude": "23.8103000",
+          "longitude": "90.4125000",
+          "accuracy": "10.00",
+          "location_updated_at": "2026-12-05T05:40:43.000000Z"
+        }
+      }
+order: 1000

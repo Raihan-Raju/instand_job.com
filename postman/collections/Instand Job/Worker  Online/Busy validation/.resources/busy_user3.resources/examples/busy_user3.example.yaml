@@ -1,0 +1,27 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:8000/api/v1/marketplace-jobs/3/assignments
+  method: POST
+  body:
+    type: json
+    content: "{\r\n    \"worker_id\": 3\r\n}"
+response:
+  statusCode: 422
+  statusText: Unprocessable Content
+  headers:
+    Host: 127.0.0.1:8000
+    Connection: close
+    X-Powered-By: PHP/8.2.18
+    Cache-Control: no-cache, private
+    Date: Sat, 05 Dec 2026 09:29:05 GMT
+    Content-Type: application/json
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+        "success": false,
+        "message": "Worker is already busy with another job.",
+        "data": null
+      }
+order: 1000
